@@ -1,0 +1,11 @@
+---
+- name: Install and configure Docker on Lavarel servers
+  hosts: laravel
+  become: yes
+  gather_facts: yes
+  
+  roles:
+    - docker_role
+    - ansible-role-laravel
+# Запуск:
+# ansible-playbook -i ./hosts ./laravel-playbook.yml --ask-pass --ask-become-pass
