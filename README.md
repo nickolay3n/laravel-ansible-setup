@@ -35,7 +35,7 @@ phpMyAdmin: http://<IP-сервера>/pma/
 Пароль: dbpass
 
 ## Структура проекта
-text
+```text
 .
 ├── docker_role/              # Роль установки Docker
 │   ├── tasks/main.yml
@@ -58,7 +58,7 @@ text
 ├── inventory.ini             # Инвентарь с IP сервера
 ├── laravel-playbook.yml      # Главный плейбук
 └── README.md                 # Эта документация
-
+```
 
 ## Переменные
 Основные переменные для настройки в ansible-role-laravel/vars/main.yml:
